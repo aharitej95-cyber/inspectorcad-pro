@@ -342,6 +342,18 @@ body::before {
 
 footer { padding-block: 28px; font-size: .85rem; color: var(--ink-2); border-top: 1px solid var(--line); background: var(--sheet); }
 footer .wrap { display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; }
+/* WhatsApp */
+.wa { background: #0B7A4B; color: #fff; border: 0; text-decoration: none; }
+.wa:hover { background: #08623C; }
+.copy.wa { padding: 10px 13px; }
+.wa-float {
+  position: fixed; right: max(16px, env(safe-area-inset-right)); bottom: max(16px, env(safe-area-inset-bottom)); z-index: 40;
+  display: inline-flex; align-items: center; gap: 9px; padding: 13px 18px; border-radius: 999px;
+  font: 600 .95rem/1 var(--body); box-shadow: 0 4px 16px rgba(20, 33, 58, .28);
+}
+.wa-float:focus-visible { outline: 3px solid var(--signal); outline-offset: 3px; }
+@media print { .wa-float { display: none; } }
+footer { padding-bottom: 84px; }
 </style>
 </head>
 <body>
@@ -650,6 +662,7 @@ T(B17)=<span class="k">TOL/DIAM</span>,0,0.025
       <div class="cards">
         <div class="ccard"><div><small>Company</small><span>SH Industrial Software Solutions</span></div></div>
         <div class="ccard"><div><small>Phone</small><span id="c-phone"><a href="tel:+919004154867" style="color:inherit">+91 90041 54867</a></span></div><button class="copy" type="button" data-copy="c-phone">Copy</button></div>
+        <div class="ccard"><div><small>WhatsApp</small><span>+91 90041 54867</span></div><a class="copy wa" href="https://wa.me/919004154867?text=Hi%2C%20I%20saw%20the%20InspectorCAD%20Pro%20website.%20I%20would%20like%20a%20demo%20%2F%20the%203-day%20free%20trial." target="_blank" rel="noopener">Chat</a></div>
         <div class="ccard"><div><small>Email</small><span id="c-email"><a href="mailto:inspectorcadpro.india@gmail.com" style="color:inherit">inspectorcadpro.india@gmail.com</a></span></div><button class="copy" type="button" data-copy="c-email">Copy</button></div>
       </div>
     </div>
@@ -662,6 +675,9 @@ T(B17)=<span class="k">TOL/DIAM</span>,0,0.025
     <span>Screens show InspectorCAD Pro v1.25 on our own practice drawing, SHISS-FLG-001. Readings, production data and quotation rates are examples.</span>
   </div>
 </footer>
+<a class="wa wa-float" href="https://wa.me/919004154867?text=Hi%2C%20I%20saw%20the%20InspectorCAD%20Pro%20website.%20I%20would%20like%20a%20demo%20%2F%20the%203-day%20free%20trial." target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp">
+  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 20.5l1.3-4.4A8.8 8.8 0 1 1 8.2 19.3z"/><path d="M8.5 10.5h7M8.5 13.7h4.5"/></svg>WhatsApp
+</a>
 
 <dialog class="lightbox" id="lightbox" aria-label="Screenshot, full size">
   <div class="lightbox-inner" id="lightbox-inner"><img id="lightbox-img" alt=""></div>
